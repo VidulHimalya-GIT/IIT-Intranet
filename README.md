@@ -4,7 +4,7 @@ Front-end prototype of a redesigned student intranet for the Informatics Institu
 
 The pages are plain HTML, CSS and JavaScript. Sign-in is simulated, so any email and password opens the dashboard, and document links only show a message for now.
 
-**Live demo:** https://iit-intranet.vercel.app
+**Live demo:** https://www.uniportal.live
 
 ## Run it
 
