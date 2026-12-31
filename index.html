@@ -37,8 +37,10 @@
 <script defer src="/_vercel/insights/script.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"></noscript>
+<link rel="preload" as="style" href="vendor/fontawesome/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="vendor/fontawesome/css/all.min.css"></noscript>
 <style>
 :root{--red:#C41230;--red-dark:#A30F27;--dark:#16181A;--gold:#C5A059;--ink:#202226;--muted:#5f656e;--line:#e5e6e8;--paper:#f4f5f6;--shadow:0 12px 32px rgba(20,22,25,.08)}
 *{box-sizing:border-box}
@@ -167,7 +169,7 @@ details p{color:var(--muted);margin:12px 0 0;font-size:15px}
 
 footer{background:var(--dark);color:#a9adb3;font-size:14px;padding:48px 0}
 footer .wrap{display:grid;grid-template-columns:2fr 1.2fr 1fr;gap:32px}
-footer h4{color:var(--gold);font-size:13px;font-weight:600;margin:0 0 14px}
+footer h3{color:var(--gold);font-family:Inter,Arial,sans-serif;font-size:13px;font-weight:600;letter-spacing:0;line-height:1.6;margin:0 0 14px}
 footer a:hover{color:#fff}
 footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 footer p{margin:0 0 12px;max-width:440px}
@@ -244,12 +246,12 @@ dialog img{max-height:86vh;width:auto;margin:0 auto}
           <span class="tag">Before</span>
           <div class="frame-bar"><i></i><i></i><i></i><span>in.iit.ac.lk</span><em><i class="fa-solid fa-expand" aria-hidden="true"></i></em></div>
           <span class="callout" aria-hidden="true"><i class="fa-solid fa-arrow-left"></i>About 50 links</span>
-          <a href="screenshots/old-intranet.webp"><img src="screenshots/old-intranet.webp" alt="The current IIT intranet: a long sidebar of links beside the general notices area" width="1440" height="900"></a>
+          <a href="screenshots/old-intranet.webp"><img src="screenshots/old-intranet.webp" srcset="screenshots/old-intranet-960.webp 960w, screenshots/old-intranet-1600.webp 1600w, screenshots/old-intranet.webp 2880w" sizes="(max-width: 900px) 100vw, 620px" alt="The current IIT intranet: a long sidebar of links beside the general notices area" width="1440" height="900"></a>
         </div>
         <div class="frame new">
           <span class="tag">After</span>
           <div class="frame-bar"><i></i><i></i><i></i><span>Overview · IIT Intranet</span><em><i class="fa-solid fa-expand" aria-hidden="true"></i></em></div>
-          <a href="screenshots/student-dashboard.webp"><img src="screenshots/student-dashboard.webp" alt="The prototype's student dashboard with today's classes, latest notices and quick links" width="1440" height="900"></a>
+          <a href="screenshots/student-dashboard.webp"><img src="screenshots/student-dashboard.webp" srcset="screenshots/student-dashboard-960.webp 960w, screenshots/student-dashboard-1600.webp 1600w, screenshots/student-dashboard.webp 2880w" sizes="(max-width: 900px) 100vw, 620px" alt="The prototype's student dashboard with today's classes, latest notices and quick links" width="1440" height="900"></a>
         </div>
       </div>
     </div>
@@ -285,7 +287,7 @@ dialog img{max-height:86vh;width:auto;margin:0 auto}
         <article class="shot wide">
           <div class="frame">
             <div class="frame-bar"><i></i><i></i><i></i><span>Overview · IIT Intranet</span><em><i class="fa-solid fa-expand" aria-hidden="true"></i><span> Select to enlarge</span></em></div>
-            <a href="screenshots/student-dashboard.webp"><img src="screenshots/student-dashboard.webp" alt="Student dashboard with today's classes, the latest notices and quick links" width="1440" height="900" loading="lazy"></a>
+            <a href="screenshots/student-dashboard.webp"><img src="screenshots/student-dashboard.webp" srcset="screenshots/student-dashboard-960.webp 960w, screenshots/student-dashboard-1600.webp 1600w, screenshots/student-dashboard.webp 2880w" sizes="(max-width: 1180px) 100vw, 1132px" alt="Student dashboard with today's classes, the latest notices and quick links" width="1440" height="900" loading="lazy"></a>
           </div>
           <div>
             <h3>One dashboard for today</h3>
@@ -296,7 +298,7 @@ dialog img{max-height:86vh;width:auto;margin:0 auto}
         <article class="shot">
           <div class="frame">
             <div class="frame-bar"><i></i><i></i><i></i><span>Sign in · IIT Intranet</span><em><i class="fa-solid fa-expand" aria-hidden="true"></i><span> Select to enlarge</span></em></div>
-            <a href="screenshots/iit_intranet_portal.webp"><img src="screenshots/iit_intranet_portal.webp" alt="Sign-in page with Google and student email sign-in" width="1440" height="900" loading="lazy"></a>
+            <a href="screenshots/iit_intranet_portal.webp"><img src="screenshots/iit_intranet_portal.webp" srcset="screenshots/iit_intranet_portal-960.webp 960w, screenshots/iit_intranet_portal-1600.webp 1600w, screenshots/iit_intranet_portal.webp 2880w" sizes="(max-width: 900px) 100vw, 720px" alt="Sign-in page with Google and student email sign-in" width="1440" height="900" loading="lazy"></a>
           </div>
           <div>
             <h3>Sign in</h3>
@@ -307,7 +309,7 @@ dialog img{max-height:86vh;width:auto;margin:0 auto}
         <article class="shot">
           <div class="frame">
             <div class="frame-bar"><i></i><i></i><i></i><span>Schedules and calendars · IIT Intranet</span><em><i class="fa-solid fa-expand" aria-hidden="true"></i><span> Select to enlarge</span></em></div>
-            <a href="screenshots/schedules.webp"><img src="screenshots/schedules.webp" alt="Schedules and calendars page" width="1440" height="900" loading="lazy"></a>
+            <a href="screenshots/schedules.webp"><img src="screenshots/schedules.webp" srcset="screenshots/schedules-960.webp 960w, screenshots/schedules-1600.webp 1600w, screenshots/schedules.webp 2880w" sizes="(max-width: 900px) 100vw, 720px" alt="Schedules and calendars page" width="1440" height="900" loading="lazy"></a>
           </div>
           <div>
             <h3>Schedules and calendars</h3>
@@ -318,7 +320,7 @@ dialog img{max-height:86vh;width:auto;margin:0 auto}
         <article class="shot">
           <div class="frame">
             <div class="frame-bar"><i></i><i></i><i></i><span>Academic resources · IIT Intranet</span><em><i class="fa-solid fa-expand" aria-hidden="true"></i><span> Select to enlarge</span></em></div>
-            <a href="screenshots/academics.webp"><img src="screenshots/academics.webp" alt="Academic resources page" width="1440" height="900" loading="lazy"></a>
+            <a href="screenshots/academics.webp"><img src="screenshots/academics.webp" srcset="screenshots/academics-960.webp 960w, screenshots/academics-1600.webp 1600w, screenshots/academics.webp 2880w" sizes="(max-width: 900px) 100vw, 720px" alt="Academic resources page" width="1440" height="900" loading="lazy"></a>
           </div>
           <div>
             <h3>Academic resources</h3>
@@ -329,7 +331,7 @@ dialog img{max-height:86vh;width:auto;margin:0 auto}
         <article class="shot">
           <div class="frame">
             <div class="frame-bar"><i></i><i></i><i></i><span>Policies and forms · IIT Intranet</span><em><i class="fa-solid fa-expand" aria-hidden="true"></i><span> Select to enlarge</span></em></div>
-            <a href="screenshots/policies-forms.webp"><img src="screenshots/policies-forms.webp" alt="Policies and forms page" width="1440" height="900" loading="lazy"></a>
+            <a href="screenshots/policies-forms.webp"><img src="screenshots/policies-forms.webp" srcset="screenshots/policies-forms-960.webp 960w, screenshots/policies-forms-1600.webp 1600w, screenshots/policies-forms.webp 2880w" sizes="(max-width: 900px) 100vw, 720px" alt="Policies and forms page" width="1440" height="900" loading="lazy"></a>
           </div>
           <div>
             <h3>Policies and forms</h3>
@@ -425,7 +427,7 @@ dialog img{max-height:86vh;width:auto;margin:0 auto}
       <a href="iit_intranet_portal.html" class="demo-link">Sign in</a>
     </div>
     <div>
-      <h4>Contact</h4>
+      <h3>Contact</h3>
       <ul>
         <!-- TODO: add the team's social accounts before the viva. -->
         <li><a href="mailto:intranetatp@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> intranetatp@gmail.com</a></li>
@@ -434,7 +436,7 @@ dialog img{max-height:86vh;width:auto;margin:0 auto}
       </ul>
     </div>
     <div>
-      <h4>This page</h4>
+      <h3>This page</h3>
       <ul>
         <li><a href="#changes">What changed</a></li>
         <li><a href="#tour">Tour</a></li>
