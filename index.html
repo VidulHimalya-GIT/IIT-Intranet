@@ -26,11 +26,25 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "UniPortal",
-  "alternateName": "IIT Intranet",
-  "url": "https://www.uniportal.live/",
-  "description": "UniPortal is a front-end prototype of a redesigned student portal for the Informatics Institute of Technology, Sri Lanka."
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.uniportal.live/#website",
+      "name": "UniPortal",
+      "alternateName": ["IIT Intranet", "uniportal.live"],
+      "url": "https://www.uniportal.live/",
+      "description": "UniPortal is a front-end prototype of a redesigned student portal for the Informatics Institute of Technology, Sri Lanka.",
+      "publisher": {"@id": "https://www.uniportal.live/#project"}
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.uniportal.live/#project",
+      "name": "UniPortal",
+      "url": "https://www.uniportal.live/",
+      "email": "intranetatp@gmail.com",
+      "sameAs": ["https://github.com/VidulHimalya-GIT/IIT-Intranet"]
+    }
+  ]
 }
 </script>
 <!-- Vercel Web Analytics: counts visits without cookies once Analytics is turned on for the project. -->
@@ -74,6 +88,7 @@ p{text-wrap:pretty}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr);gap:56px;align-items:center;padding-top:64px;padding-bottom:80px}
 .hero h1{font-size:clamp(40px,4.4vw,56px);margin-bottom:20px}
 .hero h1 em{font-style:normal;color:var(--gold)}
+.hero h1 .brand-line{display:block;font-family:Inter,Arial,sans-serif;font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
 .hero p{color:#c4c7cc;font-size:18px;max-width:500px;margin:0}
 .hero .start{margin-top:28px;padding:18px 20px;border:1px solid rgba(197,160,89,.35);border-radius:12px;background:rgba(197,160,89,.08);max-width:460px;font-size:15px;color:#e6e7e9}
 .start strong{color:#fff}
@@ -220,7 +235,7 @@ dialog img{max-height:86vh;width:auto;margin:0 auto}
 
 <header class="topbar">
   <div class="wrap">
-    <a href="#top" class="brand"><img src="IIT_Logo.png" alt="IIT Intranet home"><span>INFORMATICS<br>INSTITUTE OF<br><b>TECHNOLOGY</b></span></a>
+    <a href="#top" class="brand"><img src="IIT_Logo.png" alt="UniPortal home"><span>INFORMATICS<br>INSTITUTE OF<br><b>TECHNOLOGY</b></span></a>
     <nav class="nav" aria-label="Page sections">
       <a href="#changes">What changed</a>
       <a href="#tour">Tour</a>
@@ -237,7 +252,7 @@ dialog img{max-height:86vh;width:auto;margin:0 auto}
   <section class="hero">
     <div class="wrap">
       <div>
-        <h1>From fifty links to <em>one dashboard.</em></h1>
+        <h1><span class="brand-line">UniPortal</span>From fifty links to <em>one dashboard.</em></h1>
         <p>UniPortal (IIT Intranet) is a redesigned student portal for the Informatics Institute of Technology. Today's classes, deadlines and notices come first, with timetables, module resources and UoW and RGU forms one click away.</p>
         <p class="start"><i class="fa-solid fa-circle-info" aria-hidden="true"></i>Press <strong>Try the live demo</strong> at the top of the page and sign in with any email and password.</p>
         <a href="#changes" class="text-link">See what changed <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
