@@ -1,10 +1,10 @@
-# IIT Intranet
+# UniPortal (IIT Intranet)
 
-Front-end prototype of a redesigned student intranet for the Informatics Institute of Technology (IIT), Sri Lanka. Built for the 5COSC021C Agile Team Project at the University of Westminster.
+UniPortal is a front-end prototype of a redesigned student intranet for the Informatics Institute of Technology (IIT), Sri Lanka. Built for the 5COSC021C Agile Team Project at the University of Westminster.
 
 The pages are plain HTML, CSS and JavaScript. Sign-in is simulated, so any email and password opens the dashboard, and document links only show a message for now.
 
-**Live demo:** https://www.uniportal.live
+**Live site:** [UniPortal](https://www.uniportal.live) · [Case study](https://www.uniportal.live/case-study.html)
 
 ## Run it
 
