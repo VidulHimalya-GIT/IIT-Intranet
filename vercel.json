@@ -5,6 +5,17 @@
       "has": [
         {
           "type": "host",
+          "value": "uniportal.live"
+        }
+      ],
+      "destination": "https://www.uniportal.live/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "iit-intranet.vercel.app"
         }
       ],
@@ -17,6 +28,17 @@
         {
           "type": "host",
           "value": "iit-intranet.vercel.app"
+        }
+      ],
+      "destination": "https://www.uniportal.live/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "uniportal.live"
         }
       ],
       "destination": "https://www.uniportal.live/:path*",
